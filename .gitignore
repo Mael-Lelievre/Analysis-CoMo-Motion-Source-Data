@@ -1,3 +1,4 @@
 # Configuration locale de PyCharm
 /.idea/
 .ipynb_checkpoints
+__pychache__/
