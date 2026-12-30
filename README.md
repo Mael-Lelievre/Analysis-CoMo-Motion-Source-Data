@@ -1,5 +1,7 @@
 # Analysis of CoMo Motion Source Data 
 
+Scripts for analysing frame data from motion sources of the CoMo JavaScript environment
+
 Source type : LSM9DS1, CoMote, R-IoT
 
 
@@ -7,4 +9,4 @@ Source type : LSM9DS1, CoMote, R-IoT
 
 This project is distributed under the MIT licence.
 
-See the [LICENCE](./LICENCE.md) file for further information.
+For further information, please refer to the [LICENSE](./LICENSE) file.
