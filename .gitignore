@@ -1,7 +1,13 @@
-# Configuration locale de PyCharm
+# IDE
 /.idea/
+
+
+# build files and dependencies
 .ipynb_checkpoints
 __pycache__/
 *.pyc
 *.pyo
+
+
+#junk filles
 .DS_Store
