@@ -9,4 +9,4 @@ Source type : LSM9DS1, CoMote, R-IoT
 
 This project is distributed under the MIT licence.
 
-For further information, please refer to the [LICENSE](./LICENSE) file.
+For further information, please refer to the [LICENSE](./LICENSE.md) file.
